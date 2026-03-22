@@ -1,0 +1,14 @@
+[project]
+name = "adk-ollama"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-adk>=1.27.2",
+    "litellm>=1.82.6",
+    "ollama>=0.6.1",
+    "openai>=2.29.0",
+    "yfinance>=1.2.0",
+]
