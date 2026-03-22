@@ -19,8 +19,8 @@ The repository contains a tiny command‑line application that demonstrates:
 │   ├── .env                 # (optional) environment variables for Ollama / API keys
 │   └── agent.py             # definition of the agents and tools
 ├── main.py                  # tiny CLI entry point
-├── pyproject.toml            # project metadata \u0026 dependencies
-├── README.md                # <--- you are reading it now
+├── pyproject.toml            # project metadata & dependencies
+├── README.md                # you are reading this now
 ├── uv.lock                  # uv lock file for reproducible installs
 └── .gitignore               # standard ignores
 ```
@@ -38,17 +38,6 @@ The repository contains a tiny command‑line application that demonstrates:
    ```
 3. **Use the agents** – import `root_agent` from `app.agent` in your own code and call `root_agent.run(prompt)` (refer to the Google ADK documentation for the exact API).
 
-**Setup steps**
-
-```bash
-pip install google-adk
-ollama llama3-3b
-brew install uv
-uv add google-adk litellm ollama openai yfinance dotenv
-source .venv/bin/activate
-adk create app
-```
-
 ## Development notes
 
 * The project requires **Python 3.13+** as declared in `pyproject.toml`.
@@ -61,6 +50,17 @@ adk create app
   ```bash
   ollama pull llama3.2:3b
   ```
+
+## Setup steps
+
+```bash
+pip install google-adk
+ollama llama3-3b
+brew install uv
+uv add google-adk litellm ollama openai yfinance dotenv
+source .venv/bin/activate
+adk create app
+```
 
 ## License
 
